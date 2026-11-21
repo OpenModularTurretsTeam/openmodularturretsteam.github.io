@@ -19,4 +19,4 @@ Other changelogs: [OMT on 1.12.2](/changelog/omt/1.12.2/), [OMT on 1.20.1/1.21.1
 
 - On Forge 1.20.1, the common item tags (`c:iron_ingots`, `c:gold_ingots`, `c:redstone_dusts`, `c:quartz`, `c:diamonds`, `c:glass_panes`) are defined from Forge's own tags; Forge has none, so recipes using them matched no items
 
-The changelog of OMLib is in its repository: [OMLib 1.20.1/1.21.1/1.21.11](https://github.com/OpenModularTurretsTeam/OMLib/blob/1.20.1%2B/CHANGELOG.md).
+The changelog of OMLib is in its repository: [OMLib 1.20.1/1.21.1/1.21.11](https://github.com/OpenModularTurretsTeam/OMLib/blob/1.21.11/CHANGELOG.md).

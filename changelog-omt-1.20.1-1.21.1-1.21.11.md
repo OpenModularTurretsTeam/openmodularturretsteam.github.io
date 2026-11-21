@@ -180,4 +180,4 @@ Other changelogs: [OMT on 1.12.2](/changelog/omt/1.12.2/), [OMLib on 1.12.2](/ch
 | 4.0.0-beta.11 | 2026-10-27 |
 | 4.0.0 | 2026-11-03 |
 
-The changelogs of the single releases are in the mod's repository: [OpenModularTurrets 1.20.1/1.21.1/1.21.11](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.20.1%2B/CHANGELOG.md).
+The changelogs of the single releases are in the mod's repository: [OpenModularTurrets 1.20.1/1.21.1/1.21.11](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.21.11/CHANGELOG.md).

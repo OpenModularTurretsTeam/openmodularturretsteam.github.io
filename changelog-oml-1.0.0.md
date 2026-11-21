@@ -119,5 +119,5 @@ Compared with the 1.7.10 _FloodLights_ mod:
 | 1.0.0 | 2026-11-02 | 2026-11-03 |
 
 The changelogs of the single releases are in the mod's repository:
-[OpenModularLighting 1.20.1/1.21.1/1.21.11](https://github.com/OpenModularTurretsTeam/OpenModularLighting/blob/1.20.1%2B/CHANGELOG.md),
+[OpenModularLighting 1.20.1/1.21.1/1.21.11](https://github.com/OpenModularTurretsTeam/OpenModularLighting/blob/1.21.11/CHANGELOG.md),
 [OpenModularLighting 1.12.2](https://github.com/OpenModularTurretsTeam/OpenModularLighting/blob/1.12/CHANGELOG.md).
